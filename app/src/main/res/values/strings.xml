@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Star3D Passive</string>
+    <string name="tab_passive">گیرنده پسیو</string>
+    <string name="tab_settings">تنظیمات</string>
+    <string name="btn_start">استارت</string>
+    <string name="btn_stop">توقف</string>
+    <string name="btn_calibrate">کالیبره کردن</string>
+    <string name="btn_pinpoint">اسکن + ×</string>
+    <string name="permission_required_title">نیاز به دسترسی سخت‌افزار</string>
+    <string name="permission_required_desc">گیرنده پسیو برای نمونه‌برداری سیگنال الکترومغناطیسی/پسیو و نمایش دوربین حرارتی زنده به دسترسی میکروفون و دوربین نیاز دارد.</string>
+    <string name="btn_grant_permissions">اعطای دسترسی</string>
+</resources>

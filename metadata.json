@@ -1,0 +1,6 @@
+{
+  "name": "Star3D Passive",
+  "description": "High-precision Passive VLF/EM Receiver featuring 4x4 Mahalanobis ground balance, live thermal-emulating camera fusion, and 3D subsurface separation of shape, material, and depth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
